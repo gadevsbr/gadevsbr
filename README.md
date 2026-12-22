@@ -138,6 +138,3 @@ Se você se interessa por ferramentas para negócios locais, automação com apr
 ---
 
 Mateus Braga · GaDevs · Bahia, Brasil
-</content>
-</atem:invoke>
-</atem:function_calls>
